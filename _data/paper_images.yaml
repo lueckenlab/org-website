@@ -1,0 +1,364 @@
+# Thumbnails for publications on the Research page.
+#
+# This file is edited by hand. The citation bot (_cite/cite.py) only writes
+# _data/citations.yaml, so nothing here is overwritten by the monthly update.
+#
+# How _includes/citation.html picks an image for a publication:
+#   1. `image:` set in _data/sources.yaml (existing hand-picked art) always wins;
+#   2. otherwise the publication id is looked up in `papers:` below;
+#   3. otherwise the title is matched against `topics:` (first rule wins);
+#   4. otherwise the `default:` illustration is used.
+# New publications therefore get a topic illustration automatically. To give one
+# its real figure, add an `art:` entry (figure + credit + licence) and map the
+# publication id to it under `papers:`.
+#
+# Every figure entry names its creators (first author et al., as listed by
+# PMC or Crossref for that exact version). A preprint and its published
+# version share a figure only when Crossref or bioRxiv links them directly.
+#
+# Figures are only reused when the article (or preprint) is published under
+# CC BY or CC BY-NC and the figure carries no third-party notice (BioRender,
+# Servier, logos, "adapted from"/"reproduced with permission"). Illustrations
+# are original drawings that show the topic, never data or results.
+
+default: single-cell
+
+art:
+  # ---- Genuine figures (local, compressed WebP, max 480 px) ----
+  feature-selection:
+    kind: figure
+    image: images/papers/feature-selection.webp
+    creator: Zappia et al.
+    credit: 'Zappia et al., “Feature selection methods affect the performance of scRNA-seq data integration and querying”, Nature Methods (2025), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11978513/
+    changes: resized
+  funkyheatmap:
+    kind: figure
+    image: images/papers/funkyheatmap.webp
+    creator: Cannoodt et al.
+    credit: 'Cannoodt et al., “funkyheatmap: Visualising data frames with mixed data types”, Journal of Open Source Software (2025), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://doi.org/10.21105/joss.07698
+    changes: cropped to the left columns, resized
+  open-problems:
+    kind: figure
+    image: images/papers/open-problems.webp
+    creator: Luecken et al.
+    credit: 'Luecken et al., “Defining and benchmarking open problems in single-cell analysis”, Research Square preprint (2024), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11030530/
+    changes: cropped to panel B, resized
+  early-life-adversity:
+    kind: figure
+    image: images/papers/early-life-adversity.webp
+    creator: Kos et al.
+    credit: 'Kos et al., “Early life adversity shapes social subordination and cell type–specific transcriptomic patterning in the ventral hippocampus”, Science Advances (2023), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10691768/
+    changes: cropped to panel B, resized
+  retina-atlas:
+    kind: figure
+    image: images/papers/retina-atlas.webp
+    creator: Chen et al.
+    credit: 'Chen et al., “Integrated multi-omics single cell atlas of the human retina”, Research Square preprint (2023), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://doi.org/10.21203/rs.3.rs-3471275/v1
+    changes: cropped to panels A–D, resized
+  ly6d-dc-precursors:
+    kind: figure
+    image: images/papers/ly6d-dc-precursors.webp
+    creator: Lutz et al.
+    credit: 'Lutz et al., “Ly6D+Siglec-H+ precursors contribute to conventional dendritic cells via a Zbtb46+Ly6D+ intermediary stage”, Nature Communications (2022), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9200809/
+    changes: cropped to the top panels, resized
+  cilia-shh:
+    kind: figure
+    image: images/papers/cilia-shh.webp
+    creator: Schmidt et al.
+    credit: 'Schmidt et al., “Primary cilia and SHH signaling impairments in human and mouse models of Parkinson’s disease”, Nature Communications (2022), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9380673/
+    changes: cropped to panel a, resized
+  copd-alveolar-macrophages:
+    kind: figure
+    image: images/papers/copd-alveolar-macrophages.webp
+    creator: Baßler et al.
+    credit: 'Baßler et al., “Alveolar macrophages in early stage COPD show functional deviations with properties of impaired immune activation”, Frontiers in Immunology (2022), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9377018/
+    changes: cropped to panel E, resized
+  crispra-parkinson:
+    kind: figure
+    image: images/papers/crispra-parkinson.webp
+    creator: Giehrl-Schwab et al.
+    credit: 'Giehrl-Schwab et al., “Parkinson’s disease motor symptoms rescue by CRISPRa-reprogramming astrocytes into GABAergic neurons”, EMBO Molecular Medicine (2022), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9081909/
+    changes: resized
+  hlca-research-square:
+    kind: figure
+    image: images/papers/hlca-research-square.webp
+    creator: Luecken et al.
+    credit: 'Luecken et al., “An integrated cell atlas of the human lung in health and disease”, Research Square preprint (2022), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://doi.org/10.21203/rs.3.rs-1438584/v1
+    changes: cropped to the central panel, resized
+  hlca:
+    kind: figure
+    image: images/papers/hlca.webp
+    creator: Sikkema et al.
+    credit: 'Sikkema et al., “An integrated cell atlas of the lung in health and disease”, Nature Medicine (2023), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10287567/
+    changes: cropped to the central panel, resized
+  scarches:
+    kind: figure
+    image: images/papers/scarches.webp
+    creator: Lotfollahi et al.
+    credit: 'Lotfollahi et al., “Mapping single-cell data to reference atlases by transfer learning”, Nature Biotechnology (2021), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8763644/
+    changes: cropped to panels a–b, resized
+  diet-intestinal-stem-cells:
+    kind: figure
+    image: images/papers/diet-intestinal-stem-cells.webp
+    creator: Aliluev et al.
+    credit: 'Aliluev et al., “Diet-induced alteration of intestinal stem cell function underlies obesity and prediabetes in mice”, Nature Metabolism (2021), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8458097/
+    changes: cropped to panels a–b, resized
+  scib:
+    kind: figure
+    image: images/papers/scib.webp
+    creator: Luecken et al.
+    credit: 'Luecken et al., “Benchmarking atlas-level data integration in single-cell genomics”, Nature Methods (2022), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8748196/
+    changes: resized
+  scrnaseq-best-practices:
+    kind: figure
+    image: images/papers/scrnaseq-best-practices.webp
+    creator: Luecken & Theis
+    credit: 'Luecken & Theis, “Current best practices in single-cell RNA-seq analysis: a tutorial”, Molecular Systems Biology (2019), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6582955/
+    changes: resized
+  commwalker:
+    kind: figure
+    image: images/papers/commwalker.webp
+    creator: Luecken et al.
+    credit: 'Luecken et al., “CommWalker: correctly evaluating modules in molecular networks in light of annotation bias”, Bioinformatics (2018), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5860269/
+    changes: resized
+  cellpin:
+    kind: figure
+    image: images/papers/cellpin.webp
+    creator: Putze et al.
+    credit: 'Putze et al., “Cellpin enables reference-based imputation and denoising of spatial transcriptomes”, bioRxiv preprint (2026), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://doi.org/10.64898/2026.06.02.729566
+    changes: resized
+  hippocampus-social-stress:
+    kind: figure
+    image: images/papers/hippocampus-social-stress.webp
+    creator: De Donno et al.
+    credit: 'De Donno et al., “Single-cell characterization of the adult male hippocampus suggests a prominent, and cell-type specific, role for Nrgn and Sgk1 in response to a social stressor”, Molecular Psychiatry (2026), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12916315/
+    changes: cropped to panels a–b, resized
+
+  # ---- Existing hand-picked art from _data/sources.yaml (kept as is; credit only) ----
+  existing-open-problems:
+    kind: figure
+    creator: Luecken et al.
+    credit: 'Luecken et al., “Defining and benchmarking open problems in single-cell analysis”, Research Square preprint (2024), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11030530/
+  existing-scib:
+    kind: figure
+    creator: Luecken et al.
+    credit: 'Luecken et al., “Benchmarking atlas-level data integration in single-cell genomics”, Nature Methods (2022), Fig. 1'
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    source: https://doi.org/10.1038/s41592-021-01336-8
+  existing-hlca:
+    kind: figure
+    creator: Sikkema et al.
+    credit: 'Sikkema et al., “An integrated cell atlas of the human lung in health and disease”, bioRxiv preprint (2022), Fig. 1'
+    license: CC BY-ND 4.0
+    license_url: https://creativecommons.org/licenses/by-nd/4.0/
+    source: https://doi.org/10.1101/2022.03.10.483747
+
+  # ---- Original illustrations (topic pictures, no data) ----
+  single-cell:
+    kind: illustration
+    image: images/papers/illustrations/single-cell.svg
+    alt: A single cell in a droplet with a barcoded bead, giving a gene-by-cell matrix
+  trajectory:
+    kind: illustration
+    image: images/papers/illustrations/trajectory.svg
+    alt: Cells branching along two differentiation trajectories
+  ml-bias:
+    kind: illustration
+    image: images/papers/illustrations/ml-bias.svg
+    alt: Donors from different groups feeding a model whose balance is tilted
+  spatial-probes:
+    kind: illustration
+    image: images/papers/illustrations/spatial-probes.svg
+    alt: A tissue section with spatial transcripts and a small gene probe panel
+  reference-mapping:
+    kind: illustration
+    image: images/papers/illustrations/reference-mapping.svg
+    alt: A web app mapping a query dataset onto a reference atlas
+  multimodal:
+    kind: illustration
+    image: images/papers/illustrations/multimodal.svg
+    alt: One cell measured by RNA, chromatin, protein and spatial modalities
+  cancer-immunity:
+    kind: illustration
+    image: images/papers/illustrations/cancer-immunity.svg
+    alt: A tumour cell with activated innate immune signalling attracting T cells
+  lung-roadmap:
+    kind: illustration
+    image: images/papers/illustrations/lung-roadmap.svg
+    alt: Human lungs beside a roadmap with milestones
+  lung-cells:
+    kind: illustration
+    image: images/papers/illustrations/lung-cells.svg
+    alt: Human lungs with a zoomed-in view of lung cells
+  neuron:
+    kind: illustration
+    image: images/papers/illustrations/neuron.svg
+    alt: A neuron with an ion channel inset and a drug capsule
+  multimodal-challenge:
+    kind: illustration
+    image: images/papers/illustrations/multimodal-challenge.svg
+    alt: RNA and chromatin signals feeding into a competition trophy
+  virus-macrophage-fibrosis:
+    kind: illustration
+    image: images/papers/illustrations/virus-macrophage-fibrosis.svg
+    alt: SARS-CoV-2 reaching a macrophage that drives fibrotic strands
+  virus-entry:
+    kind: illustration
+    image: images/papers/illustrations/virus-entry.svg
+    alt: SARS-CoV-2 binding entry receptors on a cell membrane
+  virus-kidney:
+    kind: illustration
+    image: images/papers/illustrations/virus-kidney.svg
+    alt: A kidney with SARS-CoV-2 entry receptors and an antihypertensive drug
+  virus-demographics:
+    kind: illustration
+    image: images/papers/illustrations/virus-demographics.svg
+    alt: SARS-CoV-2 entry receptors and people of different age, sex and smoking status
+  expression-reconstruction:
+    kind: illustration
+    image: images/papers/illustrations/expression-reconstruction.svg
+    alt: Gene expression encoded into a small latent space and decoded back
+  batch-correction:
+    kind: illustration
+    image: images/papers/illustrations/batch-correction.svg
+    alt: Cells from two batches brought together by batch correction
+  multiomics-respiratory:
+    kind: illustration
+    image: images/papers/illustrations/multiomics-respiratory.svg
+    alt: Lungs beside stacked molecular data layers
+  benchmark:
+    kind: illustration
+    image: images/papers/illustrations/benchmark.svg
+    alt: Methods ranked on a podium
+
+# Publication id (as written by the citation bot, lower case) -> art key.
+papers:
+  doi:10.1038/s41587-025-02694-w: open-problems
+  doi:10.1101/2025.06.23.661141: trajectory
+  doi:10.21105/joss.07698: funkyheatmap
+  doi:10.1038/s41592-025-02624-3: feature-selection
+  doi:10.1038/s41556-025-01619-8: ml-bias
+  doi:10.1038/s41592-024-02496-z: spatial-probes # Fig. 1b made with BioRender
+  doi:10.1101/2024.09.19.613883: reference-mapping # preprint CC BY-NC-ND; published Fig. 1 uses BioRender
+  doi:10.21203/rs.3.rs-4181617/v1: existing-open-problems
+  doi:10.1126/sciadv.adj3793: early-life-adversity
+  doi:10.21203/rs.3.rs-3471275/v1: retina-atlas
+  doi:10.1038/s41576-023-00586-w: multimodal # not CC licensed
+  doi:10.1126/sciadv.add8564: cancer-immunity # figures use Servier Medical Art
+  doi:10.1038/s41467-022-31054-4: ly6d-dc-precursors
+  doi:10.1101/2022.08.16.504115: spatial-probes
+  doi:10.1038/s41467-022-32229-9: cilia-shh
+  doi:10.1183/13993003.02057-2021: lung-roadmap # Fig. 1 contains third-party logos and screenshots
+  doi:10.3389/fimmu.2022.917232: copd-alveolar-macrophages
+  doi:10.1016/j.neuron.2022.05.001: neuron # not open access
+  doi:10.15252/emmm.202114797: crispra-parkinson
+  doi:10.1101/2022.04.11.487796: multimodal-challenge # preprint CC BY-ND
+  doi:10.21203/rs.3.rs-1438584/v1: hlca-research-square
+  doi:10.1101/2022.03.10.483747: hlca # published version of this preprint
+  doi:10.1038/s41587-021-01001-7: scarches
+  doi:10.1016/j.cell.2021.11.033: virus-macrophage-fibrosis # free to read, not CC licensed
+  doi:10.1038/s41591-020-01227-z: virus-entry # not CC licensed
+  doi:10.1038/s42255-021-00458-9: diet-intestinal-stem-cells
+  doi:10.1101/2020.07.16.205997: reference-mapping # no direct link to a published version (bioRxiv, Crossref, Europe PMC)
+  doi:10.1101/2020.06.23.167098: virus-kidney # preprint CC BY-NC-ND
+  doi:10.1101/2020.05.28.121541: lung-cells # no direct link to a published version (bioRxiv, Crossref, Europe PMC)
+  doi:10.1038/s41592-021-01336-8: existing-scib
+  doi:10.1101/2020.05.22.111161: scib
+  doi:10.1101/2020.04.19.049254: virus-demographics # preprint CC BY-ND
+  doi:10.15252/msb.20188746: scrnaseq-best-practices
+  doi:10.1093/bioinformatics/btx706: commwalker
+  doi:10.1038/s41591-023-02327-2: existing-hlca
+  # Expected from the next citation update
+  doi:10.64898/2026.06.15.731445: expression-reconstruction # preprint CC BY-NC-ND
+  doi:10.64898/2026.06.02.729566: cellpin
+  doi:10.1038/s41588-026-02545-7: retina-atlas # author correction of the retina atlas
+  doi:10.1038/s41380-025-03417-y: hippocampus-social-stress
+  doi:10.1038/s43588-025-00943-1: batch-correction # not open access
+  doi:10.1038/s41588-025-02454-1: retina-atlas # published version of the retina preprint
+  doi:10.1183/16000617.0286-2024: multiomics-respiratory # Fig. 1 drawn in BioRender style
+
+# Title keywords -> illustration, for publications not listed above.
+# Matched case-insensitively as substrings; the first matching rule wins.
+topics:
+  - art: virus-entry
+    keywords: [sars-cov-2, covid, coronavirus]
+  - art: spatial-probes
+    keywords: [spatial, in situ, probe set]
+  - art: trajectory
+    keywords: [trajector, pseudotime, lineage, differentiation, cell fate]
+  - art: multimodal
+    keywords: [multimodal, multi-modal, modalities, multiome, multi-omic, multiomic, chromatin, atac]
+  - art: batch-correction
+    keywords: [batch, data integration, integrating]
+  - art: reference-mapping
+    keywords: [reference, mapping, query, label transfer, annotation]
+  - art: lung-cells
+    keywords: [lung, pulmonary, copd, airway, alveolar, respiratory, asthma]
+  - art: neuron
+    keywords: [brain, neuron, hippocamp, cortex, cortical, parkinson, alzheimer]
+  - art: cancer-immunity
+    keywords: [cancer, tumor, tumour, carcinoma, leukemia, lymphoma, immunotherapy]
+  - art: expression-reconstruction
+    keywords: [latent, representation, autoencoder, foundation model, generative, deep learning]
+  - art: ml-bias
+    keywords: [bias, fairness, machine learning, machine-learning]
+  - art: benchmark
+    keywords: [benchmark]

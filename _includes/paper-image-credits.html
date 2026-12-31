@@ -1,0 +1,19 @@
+<details class="paper-image-credits">
+  <summary>Figure credits</summary>
+  <ul>
+    {% for entry in site.data.paper_images.art %}
+      {% assign art = entry[1] %}
+      {% if art.kind == "figure" %}
+        <li>
+          {{ art.credit }}{% if art.changes %}, {{ art.changes }}{% endif %}.
+          <a href="{{ art.license_url }}">{{ art.license }}</a>
+          · <a href="{{ art.source }}">source</a>
+        </li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+  <p>
+    The other thumbnails are original illustrations of each paper's topic; they
+    show no data.
+  </p>
+</details>

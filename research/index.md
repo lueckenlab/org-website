@@ -30,3 +30,5 @@ Here's a list of the latest papers from the lab.
 {% include search-info.html %}
 
 {% include list.html data="citations" component="citation" style="rich" %}
+
+{% include paper-image-credits.html %}

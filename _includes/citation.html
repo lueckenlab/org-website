@@ -7,18 +7,65 @@
 
 <div class="citation">
   {% if include.style == "rich" %}
-    <a
-      href="{{ citation.link | relative_url }}"
-      class="citation-image"
-      aria-label="{{ citation.title | default: "citation link" }}"
-    >
-      <img
-        src="{{ citation.image | relative_url }}"
-        alt="{{ citation.title | default: "citation image" }}"
-        loading="lazy"
-        {% include paper_image.html %}
+    {% comment %}
+      Pick the thumbnail: hand-picked image from sources.yaml, then the
+      publication's entry in _data/paper_images.yaml, then a topic
+      illustration matched on the title, then the default illustration.
+    {% endcomment %}
+    {% assign paper_images = site.data.paper_images %}
+    {% assign paper_id = citation.id | default: "" | downcase %}
+    {% assign paper_art_key = paper_images.papers[paper_id] %}
+    {% assign paper_art = nil %}
+    {% if citation.image %}
+      {% assign paper_image = citation.image %}
+      {% if paper_art_key %}
+        {% assign paper_art = paper_images.art[paper_art_key] %}
+      {% endif %}
+    {% else %}
+      {% unless paper_art_key %}
+        {% assign paper_title = citation.title | strip_html | downcase %}
+        {% for rule in paper_images.topics %}
+          {% for keyword in rule.keywords %}
+            {% if paper_title contains keyword %}
+              {% assign paper_art_key = rule.art %}
+              {% break %}
+            {% endif %}
+          {% endfor %}
+          {% if paper_art_key %}{% break %}{% endif %}
+        {% endfor %}
+      {% endunless %}
+      {% assign paper_art_key = paper_art_key | default: paper_images.default %}
+      {% assign paper_art = paper_images.art[paper_art_key] %}
+      {% assign paper_image = paper_art.image %}
+    {% endif %}
+
+    <div class="citation-media">
+      <a
+        href="{{ citation.link | relative_url }}"
+        class="citation-image{% if paper_art.kind == "illustration" %} citation-illustration{% endif %}"
+        aria-label="{{ citation.title | default: "citation link" }}"
       >
-    </a>
+        <img
+          src="{{ paper_image | relative_url }}"
+          {% if paper_art.kind == "figure" %}
+            alt="Figure 1 from “{{ citation.title | strip_html | escape }}”"
+          {% else %}
+            alt="{{ paper_art.alt | default: citation.title | strip_html | default: "citation image" | escape }}"
+          {% endif %}
+          loading="lazy"
+          {% include paper_image.html %}
+        >
+      </a>
+      {% if paper_art.kind == "figure" %}
+        <a
+          class="citation-credit"
+          href="{{ paper_art.source }}"
+          data-tooltip="{{ paper_art.credit | escape }}{% if paper_art.changes %}, {{ paper_art.changes }}{% endif %}. Licence: <a href='{{ paper_art.license_url }}'>{{ paper_art.license }}</a>."
+        >
+          Fig. 1 · {{ paper_art.license }}
+        </a>
+      {% endif %}
+    </div>
   {% endif %}
 
   <div class="citation-text">
