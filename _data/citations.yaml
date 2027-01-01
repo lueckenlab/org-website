@@ -1,5 +1,197 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.64898/2026.06.15.731445
+  title: Benchmarking gene expression reconstruction from single-cell latent representations
+  authors:
+  - Xiaotong Fu
+  - Dominik Klein
+  - Egor Antipov
+  - Alessandro Palma
+  - Alejandro Tejada-Lapuerta
+  - Mojtaba Bahrami
+  - "Louis B. K\xFCmmerle"
+  - Manuel Lubetzki
+  - Francesco Paolo Casale
+  - Malte D. Luecken
+  - Fabian J. Theis
+  publisher: openRxiv
+  date: '2026-06-18'
+  link: https://doi.org/hc2k4t
+  orcid: 0000-0001-7464-7921
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.64898/2026.06.02.729566
+  title: Cellpin enables reference-based imputation and denoising of spatial transcriptomes
+  authors:
+  - Philipp Putze
+  - Daniele Lucarelli
+  - Deelaka Wellappili
+  - Mojtaba Bahrami
+  - Malte D. Luecken
+  - Fabian J. Theis
+  - Dieter Saur
+  publisher: openRxiv
+  date: '2026-06-05'
+  link: https://doi.org/hc2k4v
+  orcid: 0000-0001-7464-7921
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41588-026-02545-7
+  title: 'Author Correction: Single-cell atlas of the transcriptome and chromatin
+    accessibility in the human retina'
+  authors:
+  - Jin Li
+  - Jun Wang
+  - Ignacio L. Ibarra
+  - Xuesen Cheng
+  - Malte D. Luecken
+  - Jiaxiong Lu
+  - Aboozar Monavarfeshani
+  - Wenjun Yan
+  - Yiqiao Zheng
+  - Zhen Zuo
+  - Samantha Lynn Zayas Colborn
+  - Berenice Sarahi Cortez
+  - Leah A. Owen
+  - Brittney Wick
+  - Xuan Bao
+  - Jongsu Choi
+  - Maximilian Haeussler
+  - Nicholas M. Tran
+  - Karthik Shekhar
+  - Joshua R. Sanes
+  - J. Timothy Stout
+  - Shiming Chen
+  - Yumei Li
+  - Margaret M. DeAngelis
+  - Fabian J. Theis
+  - Rui Chen
+  publisher: Nature Genetics
+  date: '2026-02-18'
+  link: https://doi.org/hc2k4w
+  orcid: 0000-0001-7464-7921
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41380-025-03417-y
+  title: Single-cell characterization of the adult male hippocampus suggests a prominent,
+    and cell-type specific, role for Nrgn and Sgk1 in response to a social stressor
+  authors:
+  - Carlo De Donno
+  - Juan Pablo Lopez
+  - Malte D. Luecken
+  - Aron Kos
+  - Elena Brivio
+  - Joeri Bordes
+  - Huanqing Yang
+  - Jan M. Deussing
+  - Mathias V. Schmidt
+  - Fabian J. Theis
+  - Alon Chen
+  publisher: Molecular Psychiatry
+  date: '2026-01-19'
+  link: https://doi.org/hbncd5
+  orcid: 0000-0001-7464-7921
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s43588-025-00943-1
+  title: Toward informed batch correction for single-cell transcriptome integration
+  authors:
+  - Shuang Li
+  - "Malte L\xFCcken"
+  - John C. Marioni
+  - Sarah A. Teichmann
+  - Peng He
+  publisher: Nature Computational Science
+  date: '2026-02-16'
+  link: https://doi.org/hc2k4x
+  orcid: 0000-0001-7464-7921
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41588-025-02454-1
+  title: Single-cell atlas of the transcriptome and chromatin accessibility in the
+    human retina
+  authors:
+  - Jin Li
+  - Jun Wang
+  - Ignacio L. Ibarra
+  - Xuesen Cheng
+  - Malte D. Luecken
+  - Jiaxiong Lu
+  - Aboozar Monavarfeshani
+  - Wenjun Yan
+  - Yiqiao Zheng
+  - Zhen Zuo
+  - Samantha Lynn Zayas Colborn
+  - Berenice Sarahi Cortez
+  - Leah A. Owen
+  - Brittney Wick
+  - Xuan Bao
+  - Jongsu Choi
+  - Maximilian Haeussler
+  - Nicholas M. Tran
+  - Karthik Shekhar
+  - Joshua R. Sanes
+  - J. Timothy Stout
+  - Shiming Chen
+  - Yumei Li
+  - Margaret M. DeAngelis
+  - Fabian J. Theis
+  - Rui Chen
+  publisher: Nature Genetics
+  date: '2026-01-23'
+  link: https://doi.org/hbmjkj
+  orcid: 0000-0001-7464-7921
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1183/16000617.0286-2024
+  title: Multi-omics to study chronic respiratory diseases and viral infections
+  authors:
+  - Sobia Idrees
+  - Hao Chen
+  - Tayyaba Sadaf
+  - Saima Firdous Rehman
+  - Matt D. Johansen
+  - Keshav Raj Paudel
+  - Gang Liu
+  - Yuting Wang
+  - Malte D. Luecken
+  - Elinor Hortle
+  - Ashleigh S. Philp
+  - Kurtis F. Budden
+  - Matthew O'Rourke
+  - Gerard E. Kaiko
+  - Sionne E.M. Lucas
+  - Joanne L. Dickinson
+  - Peter C. Allen
+  - Joseph E. Powell
+  - Lai-Ying Zhang
+  - Daniel C. Chambers
+  - Tamera Corte
+  - Gaetano Caramori
+  - Maor Sauler
+  - Peter A. Wark
+  - Janine Gote-Schniering
+  - Mareike Lehmann
+  - Thomas M. Conlon
+  - Theodore S. Kapellos
+  - "Ali \xD6nder Yildirim"
+  - Rosa Faner
+  - Shyamali C. Dharmage
+  - Craig E. Wheelock
+  - Maarten van den Berge
+  - Martijn C. Nawijn
+  - Francesca Polverino
+  - Gabrielle T. Belz
+  - Sanjay H. Chotirmall
+  - Leopoldo N. Segal
+  - Alen Faiz
+  - Philip M. Hansbro
+  publisher: European Respiratory Review
+  date: '2026-01-01'
+  link: https://doi.org/hcmsdw
+  orcid: 0000-0001-7464-7921
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1038/s41587-025-02694-w
   title: Defining and benchmarking open problems in single-cell analysis
   authors:
@@ -73,7 +265,7 @@
   - Muzlifah Haniffa
   - Malte Luecken
   - Fabian J. Theis
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2025-06-27'
   link: https://doi.org/g9smgx
   orcid: 0000-0001-7464-7921
@@ -182,7 +374,7 @@
   - Alexandra Topalova
   - Malte D. Luecken
   - Fabian J. Theis
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2024-09-19'
   link: https://doi.org/g8p9bd
   orcid: 0000-0001-7464-7921
@@ -433,7 +625,7 @@
   - "Ali Ert\xFCrk"
   - Christos Samakovlis
   - Fabian J. Theis
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2022-08-17'
   link: https://doi.org/gr4h6j
   orcid: 0000-0001-7464-7921
@@ -671,7 +863,7 @@
   - Jonathan Bloom
   - Smita Krishnaswamy
   - Fabian J. Theis
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2022-04-12'
   link: https://doi.org/gsvq9p
   orcid: 0000-0001-7464-7921
@@ -850,7 +1042,7 @@
   - MC Nawijn
   - MD Luecken
   - F Theis
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2022-03-11'
   link: https://doi.org/gr3t7w
   orcid: 0000-0001-7464-7921
@@ -1233,15 +1425,16 @@
   - Ziga Avsec
   - Alexander V. Misharin
   - Fabian J. Theis
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2020-07-16'
   link: https://doi.org/fcb5
   orcid: 0000-0001-7464-7921
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1101/2020.06.23.167098
-  title: RAAS blockade, kidney disease, and expression of<i>ACE2</i>, the entry receptor
-    for SARS-CoV-2, in kidney epithelial and endothelial cells
+  title: "RAAS blockade, kidney disease, and expression of\n                  <i>ACE2</i>\n\
+    \                  , the entry receptor for SARS-CoV-2, in kidney epithelial and\
+    \ endothelial cells"
   authors:
   - Ayshwarya Subramanian
   - Katherine A Vernon
@@ -1260,7 +1453,7 @@
   - ' '
   - Aviv Regev
   - Anna Greka
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2020-06-23'
   link: https://doi.org/gr4h6m
   orcid: 0000-0001-7464-7921
@@ -1313,7 +1506,7 @@
   - Fabian J. Theis
   - Dirk Skowasch
   - Joachim L. Schultze
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2020-05-30'
   link: https://doi.org/gjwnkd
   orcid: 0000-0001-7464-7921
@@ -1359,7 +1552,7 @@
   - M Dugas
   - "M Colom\xE9-Tatch\xE9"
   - FJ Theis
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2020-05-23'
   link: https://doi.org/ghxtgj
   orcid: 0000-0001-7464-7921
@@ -1474,7 +1667,7 @@
   - Carly G. K. Ziegler
   - ' '
   - ' '
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2020-04-20'
   link: https://doi.org/ghxjh5
   orcid: 0000-0001-7464-7921
