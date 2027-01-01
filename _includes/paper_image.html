@@ -1,1 +1,6 @@
-onerror="this.src = '{{ "images/scientific_paper.svg" | relative_url }}'; this.onerror = null;"
+{% comment %}
+  If a thumbnail fails to load, show the default illustration instead, give it
+  that illustration's alt text and tile, and drop the figure credit line.
+{% endcomment %}
+{% assign fallback_art = site.data.paper_images.art[site.data.paper_images.default] %}
+onerror="this.onerror = null; this.src = '{{ fallback_art.image | relative_url }}'; this.alt = '{{ fallback_art.alt | replace: "'", "’" | escape }}'; var media = this.closest('.citation-media'); if (media) { this.parentElement.classList.add('citation-illustration'); var credit = media.querySelector('.citation-credit'); if (credit) credit.remove(); }"
