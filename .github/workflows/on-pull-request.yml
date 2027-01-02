@@ -2,21 +2,55 @@ name: on-pull-request
 run-name: on pull request activity
 
 on:
-  pull_request_target:
-    types:
-      - opened
-      - reopened
-      - synchronize
-      - closed
+  pull_request:
+    types: [opened, reopened, synchronize, closed]
+
+concurrency:
+  group: preview-pr-${{ github.event.number }}
+  cancel-in-progress: true
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
+  pages: read
 
 jobs:
-  update-citations:
-    uses: ./.github/workflows/update-citations.yaml
-
+  # Preview the citations under review. The updater writes to branches and
+  # belongs on main or the scheduled run, never in the PR build.
   build-preview:
-    needs: update-citations
+    if: github.event.action != 'closed'
     uses: ./.github/workflows/build-preview.yaml
+
+  publish-preview:
+    needs: build-preview
+    # Closing skips the build but still needs to remove the preview. Never
+    # publish fork content on the lab's origin or write for Dependabot.
+    if: >-
+      !cancelled() &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login != 'dependabot[bot]' &&
+      github.actor != 'dependabot[bot]' &&
+      (github.event.action == 'closed' || needs.build-preview.result == 'success')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Check out the base for deployment, not the PR code
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+
+      - name: Download the built site
+        if: github.event.action != 'closed'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: site-preview
+          path: _site
+
+      - name: Publish or remove the preview
+        uses: rossjrw/pr-preview-action@873417d2df72380da1f3978378fb58560bcde976 # v1
+        with:
+          source-dir: _site
+          umbrella-dir: preview
+          qr-code: 'false'
